@@ -1,0 +1,51 @@
+# Memory Master Pro - Robots.txt
+# This file tells search engine crawlers which URLs they can access on your site.
+
+User-agent: *
+Allow: /
+
+# Optimize crawl efficiency
+Allow: /favicon.ico
+Allow: /manifest.json
+Allow: /*.css
+Allow: /*.js
+Allow: /*.png
+Allow: /*.jpg
+Allow: /*.jpeg
+Allow: /*.gif
+Allow: /*.svg
+Allow: /*.webp
+
+# Block unnecessary files
+Disallow: /api/
+Disallow: /_next/static/chunks/
+Disallow: /share-score
+
+# Sitemap location
+Sitemap: https://memory-master-pro.vercel.app/sitemap.xml
+
+# Crawl delay for bots (optional)
+Crawl-delay: 1
+
+# Specific bot instructions
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot  
+Allow: /
+Crawl-delay: 1
+
+User-agent: Slurp
+Allow: /
+Crawl-delay: 1
+
+# Block common bad bots
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: / 
